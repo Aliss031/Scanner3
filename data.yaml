@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['recipient_details_box']
+
+roboflow:
+  workspace: aliss
+  project: parcel_recipient_details
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/aliss/parcel_recipient_details/dataset/2
